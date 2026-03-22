@@ -1,0 +1,26 @@
+{
+  "name": "learnpw",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000L\u0000e\u0000a\u0000r\u0000n\u0000P\u0000W\u0000\r\u0000 \u0000",
+  "main": "Chapter_04_Operator.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindhugowda8248-alt/LearnPW.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sindhugowda8248-alt/LearnPW/issues"
+  },
+  "homepage": "https://github.com/sindhugowda8248-alt/LearnPW#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
